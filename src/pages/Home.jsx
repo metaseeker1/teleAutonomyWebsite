@@ -76,9 +76,7 @@ function Hero() {
       <Glow />
       <div className="mx-auto grid min-h-[700px] max-w-7xl items-center gap-12 px-6 pb-16 lg:grid-cols-[0.9fr_1.1fr] lg:px-8">
         <div className="relative z-10">
-          <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-violet-400/20 bg-violet-500/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.25em] text-violet-300">
-            Robot control layer
-          </div>
+          
           <h1 className="max-w-2xl text-5xl font-semibold leading-[1.05] tracking-[-0.04em] text-white md:text-7xl">
             The teleoperation engine for frontier robotics.
           </h1>
@@ -108,8 +106,8 @@ const features = [
   { icon: Zap,      title: "Teleoperate",              text: "Teleoperate with VR, Exo, or leader arms with precision and low latency." },
   { icon: Video,    title: "Rich training data capture", text: "Record any session as synchronized video, telemetry, and operator commands." },
   { icon: Brain,    title: "Train intelligent robots",  text: "Pull clean robot data into imitation learning and reinforcement learning pipelines." },
-  { icon: Bot,      title: "Shared Autonomy",           badge: "COMING SOON", text: "AI-assisted control handles alignment, stabilization, and low-level execution." },
-  { icon: Activity, title: "Low Latency",               badge: "COMING SOON", text: "End-to-end control latency as low as 50ms for responsive teleoperation." },
+  { icon: Bot,      title: "Shared Autonomy",           badge: "COMING SOON", text: "AI-assisted co-pilot improves UX and handles alignment, stabilization, and low-level execution." },
+  { icon: Activity, title: "Low Latency",               badge: "COMING SOON", text: "WebRTC is made for videos, we are developing our custom protocol for Robotics on QUIC" },
 ];
 
 function FeatureSection() {
